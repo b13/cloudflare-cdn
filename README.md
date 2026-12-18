@@ -15,7 +15,7 @@ CDN zone or a specific URL within the CDN zone.
 
 It is possible to purge a single or multiple URLs
 
-    ./vendor/bin/typo3 cdn:purge --url=https://www.exmaple.com/page1 --url=https://www.exmaple.com/page2
+    ./vendor/bin/typo3 cdn:purge --url=https://www.example.com/page1 --url=https://www.example.com/page2
 
 or purge a whole CDN Zone
 
