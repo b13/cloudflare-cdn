@@ -2,9 +2,9 @@
     "name": "b13/cloudflare-cdn",
     "type": "typo3-cms-extension",
     "description": "Cloudflare CDN Adapter for purging TYPO3 caches",
-    "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=cloudflare-cdn",
+    "homepage": "https://b13.com/typo3-extensions/proxycachemanager?utm_source=packagist&utm_medium=referral&utm_campaign=cloudflare-cdn#cloudflare",
     "support": {
-        "docs": "https://github.com/b13/cloudflare-cdn#readme",
+        "docs": "https://b13.com/typo3-extensions/proxycachemanager?utm_source=packagist&utm_medium=referral&utm_campaign=cloudflare-cdn#cloudflare",
         "source": "https://github.com/b13/cloudflare-cdn",
         "issues": "https://github.com/b13/cloudflare-cdn/issues"
     },
