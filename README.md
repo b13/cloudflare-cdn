@@ -57,7 +57,7 @@ This way, you can use multiple domains in one TYPO3 installation having CDN supp
 
 The extension is licensed under GPL v2+, same as the TYPO3 Core. For details see the LICENSE file in this repository.
 
-Extension Icon courtesy of Cloudflare Inc. https://cloudflare.com
+The Cloudflare logo is a trademark of Cloudflare, Inc.
 
 ## Open Issues
 
