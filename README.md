@@ -15,7 +15,7 @@ CDN zone or a specific URL within the CDN zone.
 
 It is possible to purge a single or multiple URLs
 
-    ./vendor/bin/typo3 cdn:purge --url=https://www.exmaple.com/page1 --url=https://www.exmaple.com/page2
+    ./vendor/bin/typo3 cdn:purge --url=https://www.example.com/page1 --url=https://www.example.com/page2
 
 or purge a whole CDN Zone
 
@@ -57,7 +57,7 @@ This way, you can use multiple domains in one TYPO3 installation having CDN supp
 
 The extension is licensed under GPL v2+, same as the TYPO3 Core. For details see the LICENSE file in this repository.
 
-Extension Icon courtesy of Cloudflare Inc. https://cloudflare.com
+The Cloudflare logo is a trademark of Cloudflare, Inc.
 
 ## Open Issues
 
